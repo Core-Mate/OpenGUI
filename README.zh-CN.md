@@ -49,7 +49,7 @@ CoreMate 让 AI 智能体像真人一样操作真实移动 App，完成点击、
 
 用大白话告诉 CoreMate 你的目标，它就会拆解成一份团队可审查的分步计划，再按需在任意数量的云手机上并行执行。
 
-想试用 CoreMate，欢迎访问 [CoreMate 官网](https://www.core-mate.com/)。
+想试用 CoreMate，欢迎访问 [Core-Mate](https://www.core-mate.com/)。
 
 ## 常用命令
 

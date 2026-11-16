@@ -49,7 +49,7 @@ CoreMate の AI エージェントは、人のように実際のモバイルア�
 
 日常の言葉で目標を伝えると、CoreMate がチームで確認できる段階的な実行計画にまとめ、必要な台数のクラウドスマートフォンで並列実行します。
 
-CoreMate を試してみたい方は、[CoreMate 公式サイト](https://www.core-mate.com/)をご覧ください。
+CoreMate を試してみたい方は、[Core-Mate](https://www.core-mate.com/)をご覧ください。
 
 ## よく使うコマンド
 
